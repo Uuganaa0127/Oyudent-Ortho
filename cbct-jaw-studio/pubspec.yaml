@@ -1,0 +1,50 @@
+name: cbct_jaw_studio
+description: Offline CBCT research viewer and jaw motion simulation for Flutter.
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: '>=3.6.0 <4.0.0'
+  flutter: '>=3.27.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  file_selector: ^1.1.0
+  webview_flutter: ^4.14.1
+  webview_flutter_android: ^4.14.1
+
+flutter:
+  assets:
+    - index.html
+    - style.css
+    - app.js
+    - core.js
+    - corrections.js
+    - dental.js
+    - import.js
+    - mpr.js
+    - oral.js
+    - registration.js
+    - panorama.js
+    - session.js
+    - surface.js
+    - teaching.js
+    - patient.js
+    - tooth.js
+    - tooth-ai.js
+    - roots.js
+    - fusion.js
+    - root-review.js
+    - guard.js
+    - bite.js
+    - bite-panel.js
+    - bite-worker.js
+    - studio.js
+    - examples/upper.stl
+    - examples/lower.stl
+    - examples/lower-before.stl
+    - vendor/dicom-parser/dist/dicomParser.min.js
+    - vendor/dicom-parser/LICENSE
+    - vendor/fflate/umd/index.js
+    - vendor/fflate/LICENSE

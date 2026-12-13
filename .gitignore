@@ -1,0 +1,48 @@
+# Only source, documentation and the known synthetic fixtures belong in Git.
+# Keep real scans, exports and case logs outside this project entirely.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/Setup Offline AI.cmd
+!/Start Offline AI.cmd
+!/cbct-jaw-studio/
+!/tooth-ai/
+
+/tooth-ai/*
+!/tooth-ai/*.py
+!/tooth-ai/setup.ps1
+!/tooth-ai/NOTICE.md
+!/tooth-ai/LICENSE
+!/tooth-ai/fdi_pair_distrs.json
+
+/cbct-jaw-studio/*
+!/cbct-jaw-studio/*.js
+!/cbct-jaw-studio/index.html
+!/cbct-jaw-studio/style.css
+!/cbct-jaw-studio/*.md
+!/cbct-jaw-studio/pubspec.yaml
+!/cbct-jaw-studio/lib/
+/cbct-jaw-studio/lib/**
+!/cbct-jaw-studio/lib/**/
+!/cbct-jaw-studio/lib/**/*.dart
+!/cbct-jaw-studio/vendor/
+/cbct-jaw-studio/vendor/**
+!/cbct-jaw-studio/vendor/**/
+!/cbct-jaw-studio/vendor/dicom-parser/LICENSE
+!/cbct-jaw-studio/vendor/dicom-parser/dist/dicomParser.min.js
+!/cbct-jaw-studio/vendor/fflate/LICENSE
+!/cbct-jaw-studio/vendor/fflate/umd/index.js
+
+# Never overwrite these teaching files with a patient scan.
+!/cbct-jaw-studio/examples/
+/cbct-jaw-studio/examples/*
+!/cbct-jaw-studio/examples/upper.stl
+!/cbct-jaw-studio/examples/lower.stl
+!/cbct-jaw-studio/examples/lower-before.stl
+!/cbct-jaw-studio/examples/synthetic-upper-guard-DRAFT-NOT-FOR-WEAR.stl
+!/cbct-jaw-studio/examples/synthetic-lower-guard-DRAFT-NOT-FOR-WEAR.stl
+!/cbct-jaw-studio/examples/synthetic-upper-paired-guard-DRAFT-NOT-FOR-WEAR.stl
+!/cbct-jaw-studio/examples/synthetic-lower-paired-guard-DRAFT-NOT-FOR-WEAR.stl
+!/cbct-jaw-studio/examples/synthetic-upper-motion-guard-DRAFT-NOT-FOR-WEAR.stl
+!/cbct-jaw-studio/examples/synthetic-lower-motion-guard-DRAFT-NOT-FOR-WEAR.stl
